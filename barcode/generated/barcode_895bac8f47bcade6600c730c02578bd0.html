@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+        background: white; 
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        height: 100vh;
+        font-family: monospace;
+    }
+    .barcode-container {
+        text-align: center;
+        padding: 5px;
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+    .barcode {
+        display: flex;
+        align-items: flex-end;
+        height: 50px;
+        padding: 5px 10px;
+        background: white;
+    }
+    .bar {
+        display: inline-block;
+        background: #000;
+        margin: 0 0.5px;
+        height: 50px;
+    }
+    .bar-text {
+        font-size: 12px;
+        letter-spacing: 1px;
+        margin-top: 2px;
+        color: #333;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+<div class="barcode-container">
+    <div class="barcode"><div class="bar" style="height:36px;width:1px;"></div><div class="bar" style="height:35px;width:3px;"></div><div class="bar" style="height:32px;width:2px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:38px;width:1px;"></div><div class="bar" style="height:43px;width:3px;"></div></div>
+    <div class="bar-text">BAR00000005</div>
+</div>
+</body>
+</html>

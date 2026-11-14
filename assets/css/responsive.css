@@ -1,0 +1,139 @@
+/* responsive placeholder */
+/* assets/css/responsive.css */
+/* Additional responsive styles for mobile devices */
+
+/* ---------- Mobile First ---------- */
+@media (max-width: 576px) {
+    /* Stack cards vertically */
+    .card-deck .card {
+        margin-bottom: 15px;
+    }
+    
+    /* Full width buttons on mobile */
+    .btn-block-mobile {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    /* Hide extra columns on mobile */
+    .hide-mobile {
+        display: none !important;
+    }
+    
+    /* Adjust table font sizes */
+    .table-mobile-condensed td,
+    .table-mobile-condensed th {
+        padding: 4px 6px;
+        font-size: 0.75rem;
+    }
+    
+    /* Stack form fields */
+    .form-row-mobile .col {
+        margin-bottom: 10px;
+    }
+    
+    /* Adjust modal for mobile */
+    .modal-dialog {
+        margin: 10px;
+        max-width: 100%;
+    }
+    
+    .modal-content {
+        border-radius: 10px;
+    }
+    
+    /* Sidebar overlay */
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        z-index: 999;
+        display: none;
+    }
+    
+    .sidebar-overlay.active {
+        display: block;
+    }
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 577px) and (max-width: 992px) {
+    .hide-tablet {
+        display: none !important;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
+
+/* ---------- Print ---------- */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    .print-only {
+        display: block !important;
+    }
+    body {
+        background: white !important;
+    }
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+    .table {
+        font-size: 10px !important;
+    }
+    .table td, .table th {
+        padding: 3px 6px !important;
+    }
+}
+
+/* ---------- Utility Classes ---------- */
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.text-truncate-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Responsive tables */
+.table-responsive-stack {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Responsive images */
+.img-responsive {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Flex utilities */
+.flex-wrap-mobile {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 576px) {
+    .flex-wrap-mobile {
+        flex-wrap: wrap !important;
+    }
+    .gap-mobile-1 {
+        gap: 5px !important;
+    }
+    .gap-mobile-2 {
+        gap: 10px !important;
+    }
+}
